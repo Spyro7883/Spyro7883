@@ -15,7 +15,7 @@ Based in Bucharest, Romania. Open to frontend and full-stack opportunities, incl
 | **[MEV Forensics Agent](https://github.com/tskoyo/agentic-mev-forensics)** *(team)* | Built the frontend: a real-time investigation dashboard with an SSE-streamed tool timeline, evidence panels, and shareable reports. | Next.js · TypeScript · Tailwind CSS · SSE |
 | **[DID Wallet (ZKP)](https://github.com/Spyro7883/DID_Wallet_ZKP)** | Bachelor's thesis: a React Native identity wallet for proving age, citizenship, and income range with zero-knowledge proofs, without revealing the underlying data. | React Native · Circom · Groth16 · Solidity |
 | **[Ethereum ZK benchmarks](https://github.com/ethereum/csp-benchmarks)** *(open source)* | Contributed two merged verification benchmarks: [secp256k1 (#302)](https://github.com/ethereum/csp-benchmarks/pull/302) and [P-256 (#308)](https://github.com/ethereum/csp-benchmarks/pull/308), including circuit optimization and Rust benchmark tooling. | Circom · Rust · Groth16 |
-| **[tex2png](https://github.com/Spyro7883/tex2png)** | LaTeX-to-image tooling with blank-render detection and retry handling; 48 regression tests in CI across three operating systems. | Node.js · JavaScript · GitHub Actions |
+| **TuneBridge** | Desktop app that automates preparing music for my personal library: it can retune tracks and upload them to iBroadcast. | Desktop app · Audio processing · Automation |
 | **[DeFi Risk Analyzer](https://github.com/tskoyo/defi-risk-analyzer)** *(team)* | Built the swap UI and smart-contract integration for a Uniswap v4 liquidity-risk prototype. | Next.js · wagmi · viem · Solidity |
 
 ---
